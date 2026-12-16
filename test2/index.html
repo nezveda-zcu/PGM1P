@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>TEST 2</title>
+        <meta name="description" content="">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body onload="nacteni()">
+        <div>
+            <button onclick="buy()">Přidat do vozu</button>
+            <button onclick="buyall()">Koupit vše</button><br>
+            <h1>Rozšiřující výbava</h1>
+            <p id="nabidka"></p>
+        </div>
+        <div>
+            <button onclick="sell()">Odebrat z vozu</button>
+            <button onclick="sellall()">Odebrat vše</button><br>
+            <h1>Zakoupená výbava</h1>
+            <input id="cena" readonly>
+            <p id="nakup"></p>
+        </div>
+        
+        <script src="script.js" async defer></script>
+    </body>
+</html>
